@@ -75,6 +75,10 @@ The app starts on `http://localhost:5000`. Go to `/auth/register` to create your
 > ./node_modules/.bin/tailwindcss -i tailwind.input.css -o static/tailwind.css --minify
 > ```
 
+### Evaluate the agent
+
+`python -m evals.run` asks the agent questions with known answers and scores it. See [evals/README.md](evals/README.md).
+
 ### Reset locally
 
 **Full wipe (delete the file):**
